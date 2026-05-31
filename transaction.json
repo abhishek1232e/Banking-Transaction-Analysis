@@ -1,0 +1,22 @@
+[
+{"transaction_id": 9001, "account_id": 5001, "date": "2024-02-01", "type": "Debit", "amount": 5000, "category": "Shopping", "description": "Mall Purchase"},
+{"transaction_id": 9002, "account_id": 5002, "date": "2024-02-01", "type": "Credit", "amount": 25000, "category": "Salary", "description": "Salary Credit"},
+{"transaction_id": 9003, "account_id": 5001, "date": "2024-02-03", "type": "Credit", "amount": 10000, "category": "Transfer", "description": "Friend Transfer"},
+{"transaction_id": 9004, "account_id": 5003, "date": "2024-02-05", "type": "Debit", "amount": 2000, "category": "Food", "description": "Restaurant"},
+{"transaction_id": 9005, "account_id": 5002, "date": "2024-02-07", "type": "Debit", "amount": 15000, "category": "Travel", "description": "Flight Booking"},
+{"transaction_id": 9006, "account_id": 5004, "date": "2024-02-10", "type": "Credit", "amount": 35000, "category": "Salary", "description": "Salary Credit"},
+{"transaction_id": 9007, "account_id": 5005, "date": "2024-02-12", "type": "Debit", "amount": 50000, "category": "Investment", "description": "Stock Purchase"},
+{"transaction_id": 9008, "account_id": 5001, "date": "2024-02-15", "type": "Debit", "amount": 3000, "category": "Utilities", "description": "Electricity Bill"},
+{"transaction_id": 9009, "account_id": 5006, "date": "2024-02-18", "type": "Credit", "amount": 18000, "category": "Salary", "description": "Salary Credit"},
+{"transaction_id": 9010, "account_id": 5003, "date": "2024-02-20", "type": "Debit", "amount": 10000, "category": "Shopping", "description": "Electronics"},
+{"transaction_id": 9011, "account_id": 5007, "date": "2024-02-22", "type": "Credit", "amount": 45000, "category": "Salary", "description": "Salary Credit"},
+{"transaction_id": 9012, "account_id": 5002, "date": "2024-02-25", "type": "Debit", "amount": 8000, "category": "Food", "description": "Groceries"},
+{"transaction_id": 9013, "account_id": 5008, "date": "2024-02-28", "type": "Credit", "amount": 32000, "category": "Salary", "description": "Salary Credit"},
+{"transaction_id": 9014, "account_id": 5004, "date": "2024-03-01", "type": "Debit", "amount": 2000, "category": "Entertainment", "description": "Movie Tickets"},
+{"transaction_id": 9015, "account_id": 5009, "date": "2024-03-03", "type": "Debit", "amount": 100000, "category": "Investment", "description": "Mutual Fund"},
+{"transaction_id": 9016, "account_id": 5001, "date": "2024-03-05", "type": "Debit", "amount": 1500, "category": "Food", "description": "Lunch"},
+{"transaction_id": 9017, "account_id": 5005, "date": "2024-03-07", "type": "Credit", "amount": 20000, "category": "Transfer", "description": "Client Payment"},
+{"transaction_id": 9018, "account_id": 5003, "date": "2024-03-10", "type": "Debit", "amount": 5000, "category": "Utilities", "description": "Internet Bill"},
+{"transaction_id": 9019, "account_id": 5007, "date": "2024-03-12", "type": "Debit", "amount": 3000, "category": "Shopping", "description": "Clothing"},
+{"transaction_id": 9020, "account_id": 5006, "date": "2024-03-15", "type": "Debit", "amount": 1000, "category": "Food", "description": "Coffee Shop"}
+]

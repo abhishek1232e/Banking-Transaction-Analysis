@@ -1,0 +1,12 @@
+[
+{"customer_id": 1001, "name": "Amit Kumar", "phone": "9876543001", "email": "amit.k@email.com", "city": "Mumbai", "occupation": "Salaried", "age": 32},
+{"customer_id": 1002, "name": "Priya Singh", "phone": "9876543002", "email": "priya.s@email.com", "city": "Delhi", "occupation": "Business", "age": 28},
+{"customer_id": 1003, "name": "Rahul Verma", "phone": "9876543003", "email": "rahul.v@email.com", "city": "Bangalore", "occupation": "Salaried", "age": 35},
+{"customer_id": 1004, "name": "Neha Gupta", "phone": "9876543004", "email": "neha.g@email.com", "city": "Mumbai", "occupation": "Professional", "age": 30},
+{"customer_id": 1005, "name": "Vikram Reddy", "phone": "9876543005", "email": "vikram.r@email.com", "city": "Hyderabad", "occupation": "Business", "age": 45},
+{"customer_id": 1006, "name": "Anjali Sharma", "phone": "9876543006", "email": "anjali.s@email.com", "city": "Delhi", "occupation": "Salaried", "age": 26},
+{"customer_id": 1007, "name": "Rajesh Patel", "phone": "9876543007", "email": "rajesh.p@email.com", "city": "Ahmedabad", "occupation": "Professional", "age": 38},
+{"customer_id": 1008, "name": "Deepa Nair", "phone": "9876543008", "email": "deepa.n@email.com", "city": "Bangalore", "occupation": "Salaried", "age": 29},
+{"customer_id": 1009, "name": "Sanjay Joshi", "phone": "9876543009", "email": "sanjay.j@email.com", "city": "Pune", "occupation": "Business", "age": 52},
+{"customer_id": 1010, "name": "Pooja Desai", "phone": "9876543010", "email": "pooja.d@email.com", "city": "Mumbai", "occupation": "Professional", "age": 31}
+]

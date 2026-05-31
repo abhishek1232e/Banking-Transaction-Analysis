@@ -1,0 +1,10 @@
+[
+{"director_id": 1, "name": "Christopher Nolan", "country": "UK", "birth_year": 1970, "total_films": 12},
+{"director_id": 2, "name": "Steven Spielberg", "country": "USA", "birth_year": 1946, "total_films": 34},
+{"director_id": 3, "name": "James Cameron", "country": "Canada", "birth_year": 1954, "total_films": 9},
+{"director_id": 4, "name": "Quentin Tarantino", "country": "USA", "birth_year": 1963, "total_films": 10},
+{"director_id": 5, "name": "Martin Scorsese", "country": "USA", "birth_year": 1942, "total_films": 25},
+{"director_id": 6, "name": "David Fincher", "country": "USA", "birth_year": 1962, "total_films": 11},
+{"director_id": 7, "name": "Greta Gerwig", "country": "USA", "birth_year": 1983, "total_films": 4},
+{"director_id": 8, "name": "Bong Joon-ho", "country": "South Korea", "birth_year": 1969, "total_films": 7}
+]

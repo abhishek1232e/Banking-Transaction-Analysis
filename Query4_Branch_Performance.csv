@@ -1,0 +1,6 @@
+_id,branch_name,city,total_balance,total_accounts,avg_balance
+1,Main Branch,Mumbai,810000,3,270000
+3,West End Branch,Mumbai,528000,2,264000
+2,Downtown Branch,Delhi,168000,2,84000
+4,South Branch,Bangalore,82000,2,41000
+5,North Branch,Delhi,45000,1,45000

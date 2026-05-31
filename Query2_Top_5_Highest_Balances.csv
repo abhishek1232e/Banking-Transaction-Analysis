@@ -1,0 +1,8 @@
+_id,account_type,balance,status,customer_name,city,occupation,branch_name
+6a1591096d45140e606ed591,Current,750000,Active,Sanjay Joshi,Pune,Business,Main Branch
+6a1591096d45140e606ed58d,Current,500000,Active,Vikram Reddy,Hyderabad,Business,West End Branch
+6a1591096d45140e606ed58a,Current,150000,Active,Priya Singh,Delhi,Business,Downtown Branch
+6a1591096d45140e606ed58b,Savings,50000,Active,Rahul Verma,Bangalore,Salaried,South Branch
+6a1591096d45140e606ed58f,Salary,45000,Active,Rajesh Patel,Ahmedabad,Professional,North Branch
+6a1591096d45140e606ed58c,Salary,35000,Active,Neha Gupta,Mumbai,Professional,Main Branch
+6a1591096d45140e606ed590,Savings,32000,Active,Deepa Nair,Bangalore,Salaried,South Branch

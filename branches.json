@@ -1,0 +1,7 @@
+[
+{"branch_id": 1, "branch_name": "Main Branch", "city": "Mumbai", "ifsc_code": "BANK0001", "manager": "Rajesh Khanna"},
+{"branch_id": 2, "branch_name": "Downtown Branch", "city": "Delhi", "ifsc_code": "BANK0002", "manager": "Priya Sharma"},
+{"branch_id": 3, "branch_name": "West End Branch", "city": "Mumbai", "ifsc_code": "BANK0003", "manager": "Amit Patel"},
+{"branch_id": 4, "branch_name": "South Branch", "city": "Bangalore", "ifsc_code": "BANK0004", "manager": "Neha Singh"},
+{"branch_id": 5, "branch_name": "North Branch", "city": "Delhi", "ifsc_code": "BANK0005", "manager": "Vikram Reddy"}
+]

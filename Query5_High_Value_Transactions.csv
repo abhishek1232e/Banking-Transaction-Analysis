@@ -1,0 +1,7 @@
+_id,date,type,amount,category,description,customer_name,branch,account_type
+6a1591296d45140e606ed5b3,2024-03-03,Debit,100000,Investment,Mutual Fund,Sanjay Joshi,Main Branch,Current
+6a1591296d45140e606ed5ab,2024-02-12,Debit,50000,Investment,Stock Purchase,Vikram Reddy,West End Branch,Current
+6a1591296d45140e606ed5af,2024-02-22,Credit,45000,Salary,Salary Credit,Rajesh Patel,North Branch,Salary
+6a1591296d45140e606ed5aa,2024-02-10,Credit,35000,Salary,Salary Credit,Neha Gupta,Main Branch,Salary
+6a1591296d45140e606ed5b1,2024-02-28,Credit,32000,Salary,Salary Credit,Deepa Nair,South Branch,Savings
+6a1591296d45140e606ed5a6,2024-02-01,Credit,25000,Salary,Salary Credit,Priya Singh,Downtown Branch,Current
